@@ -18,7 +18,7 @@ static int needs_quotes(const char *s) {
             return 1;
     }
     return 0;
-
+}
 static char *build_cmdline(const char *const argv[]) {
     size_t cap = 1;
     size_t i;
